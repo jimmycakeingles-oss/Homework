@@ -1,0 +1,14 @@
+C:\ftp\Rogelio\S02-Homework\S02-Homework\bin\Debug\net10.0\S02-Homework.exe
+C:\ftp\Rogelio\S02-Homework\S02-Homework\bin\Debug\net10.0\S02-Homework.deps.json
+C:\ftp\Rogelio\S02-Homework\S02-Homework\bin\Debug\net10.0\S02-Homework.runtimeconfig.json
+C:\ftp\Rogelio\S02-Homework\S02-Homework\bin\Debug\net10.0\S02-Homework.dll
+C:\ftp\Rogelio\S02-Homework\S02-Homework\bin\Debug\net10.0\S02-Homework.pdb
+C:\ftp\Rogelio\S02-Homework\S02-Homework\obj\Debug\net10.0\S02-Homework.GeneratedMSBuildEditorConfig.editorconfig
+C:\ftp\Rogelio\S02-Homework\S02-Homework\obj\Debug\net10.0\S02-Homework.AssemblyInfoInputs.cache
+C:\ftp\Rogelio\S02-Homework\S02-Homework\obj\Debug\net10.0\S02-Homework.AssemblyInfo.cs
+C:\ftp\Rogelio\S02-Homework\S02-Homework\obj\Debug\net10.0\S02-Homework.csproj.CoreCompileInputs.cache
+C:\ftp\Rogelio\S02-Homework\S02-Homework\obj\Debug\net10.0\S02-Homework.dll
+C:\ftp\Rogelio\S02-Homework\S02-Homework\obj\Debug\net10.0\refint\S02-Homework.dll
+C:\ftp\Rogelio\S02-Homework\S02-Homework\obj\Debug\net10.0\S02-Homework.pdb
+C:\ftp\Rogelio\S02-Homework\S02-Homework\obj\Debug\net10.0\S02-Homework.genruntimeconfig.cache
+C:\ftp\Rogelio\S02-Homework\S02-Homework\obj\Debug\net10.0\ref\S02-Homework.dll

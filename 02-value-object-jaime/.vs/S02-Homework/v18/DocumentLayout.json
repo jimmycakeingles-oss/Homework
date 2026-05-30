@@ -1,0 +1,108 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\ftp\\Rogelio\\S02-Homework\\S02-Homework\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{849B52A1-EC26-26AB-41B8-C990C17A65AB}|S02-Homework.csproj|c:\\ftp\\rogelio\\s02-homework\\s02-homework\\docs\\adr\\adr-001-value-object.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{849B52A1-EC26-26AB-41B8-C990C17A65AB}|S02-Homework.csproj|solutionrelative:docs\\adr\\adr-001-value-object.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849B52A1-EC26-26AB-41B8-C990C17A65AB}|S02-Homework.csproj|c:\\ftp\\rogelio\\s02-homework\\s02-homework\\email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{849B52A1-EC26-26AB-41B8-C990C17A65AB}|S02-Homework.csproj|solutionrelative:email.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849B52A1-EC26-26AB-41B8-C990C17A65AB}|S02-Homework.csproj|c:\\ftp\\rogelio\\s02-homework\\s02-homework\\username.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{849B52A1-EC26-26AB-41B8-C990C17A65AB}|S02-Homework.csproj|solutionrelative:username.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{849B52A1-EC26-26AB-41B8-C990C17A65AB}|S02-Homework.csproj|c:\\ftp\\rogelio\\s02-homework\\s02-homework\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{849B52A1-EC26-26AB-41B8-C990C17A65AB}|S02-Homework.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\ftp\\Rogelio\\S02-Homework\\S02-Homework\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\ftp\\Rogelio\\S02-Homework\\S02-Homework\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T00:59:34.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ADR-001-value-object.md",
+              "DocumentMoniker": "C:\\ftp\\Rogelio\\S02-Homework\\S02-Homework\\docs\\adr\\ADR-001-value-object.md",
+              "RelativeDocumentMoniker": "docs\\adr\\ADR-001-value-object.md",
+              "ToolTip": "C:\\ftp\\Rogelio\\S02-Homework\\S02-Homework\\docs\\adr\\ADR-001-value-object.md",
+              "RelativeToolTip": "docs\\adr\\ADR-001-value-object.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-05-30T00:56:02.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Username.cs",
+              "DocumentMoniker": "C:\\ftp\\Rogelio\\S02-Homework\\S02-Homework\\Username.cs",
+              "RelativeDocumentMoniker": "Username.cs",
+              "ToolTip": "C:\\ftp\\Rogelio\\S02-Homework\\S02-Homework\\Username.cs",
+              "RelativeToolTip": "Username.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T00:53:08.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Email.cs",
+              "DocumentMoniker": "C:\\ftp\\Rogelio\\S02-Homework\\S02-Homework\\Email.cs",
+              "RelativeDocumentMoniker": "Email.cs",
+              "ToolTip": "C:\\ftp\\Rogelio\\S02-Homework\\S02-Homework\\Email.cs",
+              "RelativeToolTip": "Email.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T00:52:46.692Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
